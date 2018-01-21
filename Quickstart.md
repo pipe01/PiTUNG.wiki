@@ -1,4 +1,19 @@
-This is the most basic mod possible:
+# Creating a simple mod
+
+## Requirements
+* [Visual Studio 2017](https://www.visualstudio.com) (older versions may work as well)
+
+## Preparation
+
+First, make you already have a PiTUNG binary. If you don't, see [this wiki page](https://github.com/pipe01/PiTUNG/wiki/Getting-a-PiTUNG-binary).
+
+## Setting up Visual Studio
+
+Open Visual Studio and create a new .NET Framework library project.
+
+Once the project is loaded, open the project properties and set the target .NET framework version to **v3.5**.
+Then, add these three references to the project: `0Harmony.dll`, `Assembly-CSharp.dll` and `PiTung Bootstrap.dll`. All of these can be found in the output folder of your PiTung build. If you downloaded your binaries
+
 ```C#
 using PiTung_Bootstrap;
 using System;
