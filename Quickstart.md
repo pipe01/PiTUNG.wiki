@@ -21,8 +21,8 @@ using UnityEngine;
 
 public class MyMod : Mod
 {
-    public override string ModName => "Your mod name goes here";
-    public override string ModAuthor => "your name";
+    public override string Name => "Your mod name goes here";
+    public override string Author => "your name";
     public override Version ModVersion => new Version(1, 0, 0);
 
     protected override KeyCode[] ModKeys => new[] { KeyCode.O };
@@ -41,11 +41,14 @@ public class MyMod : Mod
         if (Pressed)
             ModUtilities.Graphics.DrawText("You pressed O", new Vector2(5, 15), Color.green);
     }
-    
-    [Postfix(typeof(BehaviorManager), "Awake")]
-    public static void BehaviorManagerAwake(BehaviorManager __instance)
+}
+
+[Target(typeof(BehaviorManager)]
+public static class BehaviorManagerPatch
+{
+    static void Awake(BehaviorManager __instance)
     {
-        ModUtilities.Log("Hello debug!");
+        IGConsole.Log("Hello debug!");
     }
 }
 ```
