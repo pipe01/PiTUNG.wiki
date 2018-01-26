@@ -16,6 +16,7 @@ Then, add these three references to the project: `0Harmony.dll`, `Assembly-CShar
 
 ```C#
 using PiTung_Bootstrap;
+using PiTung_Bootstrap.Console;
 using System;
 using UnityEngine;
 
