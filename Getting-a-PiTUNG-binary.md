@@ -11,6 +11,6 @@ We are going to use Git to download PiTUNG's code. Open a command prompt and exe
 This will have created a folder called "PiTUNG" wherever you executed this command. 
 
 ## Building PiTUNG
-Go to the "lib" folder under the previously created "PiTUNG" folder and copy the required files. More info on this can be found in [a text file](https://github.com/pipe01/PiTUNG/blob/master/lib/files-that-must-go-here.txt) under the "lib" folder.
+Go to the "lib" folder under the previously created "PiTUNG" folder and copy the required files. More info on this can be found in [a text file](../../blob/master/lib/files-that-must-go-here.txt) under the "lib" folder.
 
 Go to the "PiTUNG" folder and you will find a file named "PiTung Bootstrap.csproj". Open it with Visual Studio and press compile. If all goes well, you will have successfully built PiTUNG!
