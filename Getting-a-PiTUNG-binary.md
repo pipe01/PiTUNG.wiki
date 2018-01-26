@@ -1,5 +1,3 @@
-# Getting a PiTUNG binary
-
 ## Requirements
 * [Visual Studio 2017](https://www.visualstudio.com) (older versions may work as well)
 * [Git](https://git-scm.com/downloads)
