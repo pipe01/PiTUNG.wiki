@@ -12,7 +12,7 @@ First, make you already have a PiTUNG binary. If you don't, see [this wiki page]
 Open Visual Studio and create a new .NET Framework library project.
 
 Once the project is loaded, open the project properties and set the target .NET framework version to **v3.5**.
-Then, add these references to the project: `Assembly-CSharp.dll`, `PiTung Bootstrap.dll`, and (optionally) `0Harmony.dll`. All of these can be found in the output folder of your PiTung build. If you downloaded your binaries
+Then, add these references to the project: `Assembly-CSharp.dll`, `PiTung Bootstrap.dll`, and (optionally) `0Harmony.dll`. All of these can be found in the output folder of your PiTUNG build.
 
 ```C#
 using PiTung_Bootstrap;
