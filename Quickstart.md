@@ -47,6 +47,7 @@ public class MyMod : Mod
 [Target(typeof(BehaviorManager)]
 public static class BehaviorManagerPatch
 {
+    [PatchMethod]
     static void Awake(BehaviorManager __instance)
     {
         IGConsole.Log("Hello debug!");
