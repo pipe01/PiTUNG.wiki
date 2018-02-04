@@ -5,7 +5,7 @@
 
 ## Preparation
 
-First, make you already have a PiTUNG binary. If you don't, see [this wiki page](https://github.com/pipe01/PiTUNG/wiki/Getting-a-PiTUNG-binary).
+First, make you already have a PiTUNG binary. If you don't, see [this wiki page](Getting-a-PiTUNG-binary).
 
 ## Setting up Visual Studio
 
