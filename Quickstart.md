@@ -24,6 +24,7 @@ public class MyMod : Mod
 {
     public override string Name => "Your mod name goes here";
     public override string Author => "your name";
+    public override string PackageName => "me.name.ModName"
     public override Version ModVersion => new Version(1, 0, 0);
 
     protected override KeyCode[] ModKeys => new[] { KeyCode.O };
