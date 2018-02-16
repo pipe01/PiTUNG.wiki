@@ -1,7 +1,7 @@
 # Creating a simple mod
 
 ## Requirements
-* [Visual Studio 2017](https://www.visualstudio.com) (older versions may work as well)
+* [Visual Studio 2017](https://www.visualstudio.com) (older versions may or may not work)
 
 ## Preparation
 
