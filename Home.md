@@ -1,4 +1,4 @@
-Welcome to the pitung wiki!
+Welcome to the PiTUNG wiki!
 
 
-If you are a developer, you might be interested in [this](Quickstart).
+You may want to take a look at the [documentation](http://pipe01.github.io/PiTUNG).
